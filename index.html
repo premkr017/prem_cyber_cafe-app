@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prem Cyber Cafe</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* ================= ROOT COLORS ================= */
+:root{
+    --primary:#0f172a;
+    --secondary:#1e293b;
+    --accent:#00c6ff;
+    --gold:#ffd700;
+    --text:#111;
+    --white:#fff;
+}
+
+/* ================= RESET & BASE ================= */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+/* DARK MODE */
+.dark{
+    --primary:#020617;
+    --secondary:#0f172a;
+    --text:#f1f5f9;
+    --white:#020617;
+}
+
+body{
+background:var(--white);
+color:var(--text);
+}
+
+/* ================= NAVBAR ================= */
+nav{
+background:var(--primary);
+color:#fff;
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+color:var(--gold);
+}
+
+nav ul{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:500;
+}
+
+.toggle-btn{
+cursor:pointer;
+background:var(--gold);
+border:none;
+padding:6px 12px;
+border-radius:6px;
+}
+
+/* ================= HERO ================= */
+.hero{
+height:90vh;
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:white;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:48px;
+}
+
+.hero p{
+margin-top:10px;
+font-size:20px;
+}
+
+/* ================= SECTION ================= */
+section{
+padding:60px 40px;
+}
+
+h2{
+text-align:center;
+margin-bottom:30px;
+color:var(--primary);
+}
+
+/* ================= SERVICES ================= */
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.card{
+background:var(--secondary);
+color:white;
+padding:25px;
+border-radius:12px;
+text-align:center;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+/* ================= PRICE TABLE ================= */
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+th,td{
+border:1px solid #ccc;
+padding:12px;
+text-align:center;
+}
+
+th{
+background:var(--primary);
+color:white;
+}
+
+/* ================= GALLERY ================= */
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+}
+
+.gallery img{
+width:100%;
+border-radius:10px;
+}
+
+/* ================= CONTACT ================= */
+.contact-box{
+text-align:center;
+line-height:2;
+}
+
+/* ================= BUTTON FLOAT ================= */
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:14px;
+border-radius:50%;
+text-decoration:none;
+font-size:22px;
+}
+
+.call{
+position:fixed;
+bottom:90px;
+right:20px;
+background:#007bff;
+color:white;
+padding:14px;
+border-radius:50%;
+text-decoration:none;
+font-size:22px;
+}
+
+/* ================= FOOTER ================= */
+footer{
+background:var(--primary);
+color:white;
+text-align:center;
+padding:25px;
+}
+
+.social i{
+margin:10px;
+font-size:20px;
+cursor:pointer;
+}
+
+@media(max-width:768px){
+.hero h1{
+font-size:30px;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+<div class="logo">Prem Cyber Cafe</div>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="price.html">Price</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+<button class="toggle-btn" onclick="toggleDark()">Dark Mode</button>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+<h1>Prem Cyber Cafe</h1>
+<p>Fast Service, Smart Solution</p>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<h2>About Us</h2>
+<p style="text-align:center;max-width:900px;margin:auto;">
+Prem Cyber Cafe एक आधुनिक डिजिटल सेवा केंद्र है जहाँ सभी ऑनलाइन कार्य एक ही स्थान पर तेज़,
+सुरक्षित और भरोसेमंद तरीके से किए जाते हैं।
+हम Online Form Filling, Printing & Scanning, Aadhar Services, PAN Card,
+CSC Services, Internet Browsing तथा Government & Private Online Services प्रदान करते हैं।
+</p>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+<h2>Our Services</h2>
+<div class="services">
+
+<div class="card">Online Form Filling</div>
+<div class="card">Printing & Scanning</div>
+<div class="card">PAN Card Service</div>
+<div class="card">Aadhar Services</div>
+<div class="card">CSC Digital Services</div>
+<div class="card">Internet Browsing</div>
+<div class="card">Government Services</div>
+<div class="card">Private Online Services</div>
+
+</div>
+</section>
+
+<!-- PRICE -->
+<section id="price">
+<h2>Price List</h2>
+
+<table>
+<tr>
+<th>Service</th>
+<th>Price</th>
+</tr>
+<tr><td>Print Out</td><td>₹10</td></tr>
+<tr><td>Online Form</td><td>₹50+</td></tr>
+<tr><td>Scanning</td><td>₹20</td></tr>
+<tr><td>PAN Card</td><td>₹150</td></tr>
+<tr><td>Internet Use</td><td>₹30/hr</td></tr>
+</table>
+
+</section>
+
+<!-- GALLERY -->
+<section>
+<h2>Gallery</h2>
+<div class="gallery">
+<img src="https://source.unsplash.com/600x400/?cybercafe">
+<img src="https://source.unsplash.com/600x400/?computer">
+<img src="https://source.unsplash.com/600x400/?office">
+<img src="https://source.unsplash.com/600x400/?internet">
+</div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section>
+<h2>Why Choose Us</h2>
+<div class="services">
+<div class="card">Fast Service</div>
+<div class="card">Secure Work</div>
+<div class="card">Trusted Support</div>
+<div class="card">All Digital Services</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact Us</h2>
+
+<div class="contact-box">
+<p><strong>Owner:</strong> R Ritik Kumar</p>
+<p><strong>Phone:</strong> 7323078109</p>
+<p><strong>Email:</strong> nikeshkumar0147@gmail.com</p>
+<p><strong>Address:</strong> Bhaluwahiya Chauk Main Road Ramgarhwa to Raxaul</p>
+<p><strong>Timing:</strong> Mon-Fri 9AM-7PM | Saturday 9AM-5PM | Sunday Closed</p>
+</div>
+
+<br>
+
+<iframe src="https://share.google/WNATxCA9lufqJKPyi"
+width="100%" height="350" style="border:0;"></iframe>
+
+</section>
+
+<!-- FLOAT BUTTONS -->
+<a class="whatsapp" href="https://wa.me/917323078109" target="_blank">💬</a>
+<a class="call" href="tel:7323078109">📞</a>
+
+<!-- FOOTER -->
+<footer>
+
+<h3>Prem Cyber Cafe</h3>
+
+<div class="social">
+<i>Instagram</i> |
+<i>Facebook</i> |
+<i>Twitter</i> |
+<i>LinkedIn</i> |
+<i>GitHub</i>
+</div>
+
+<p>© 2026 Prem Cyber Cafe | All Rights Reserved</p>
+
+</footer>
+
+<script>
+
+/* DARK MODE */
+function toggleDark(){
+document.body.classList.toggle("dark");
+}
+
+</script>
+
+</body>
+</html>
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Prem Cyber Cafe - Fast Service, Smart Solution. Your one-stop destination for all digital services">
+    <meta name="theme-color" content="#0f172a">
+    <title>Prem Cyber Cafe | Fast Service, Smart Solution</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#home" class="logo">
+                <i class="fas fa-laptop-code"></i>
+                <span>Prem Cyber Cafe</span>
+            </a>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><button class="dark-mode-btn" id="darkModeToggle"><i class="fas fa-moon"></i></button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Prem Cyber Cafe</h1>
+            <p class="tagline">Fast Service, Smart Solution</p>
+            <p class="hero-text">Your one-stop destination for all digital services. We provide fast, secure, and reliable solutions for all your computer and online needs.</p>
+            <div class="hero-buttons">
+                <a href="#services" class="btn btn-primary">Our Services</a>
+                <a href="#contact" class="btn btn-secondary">Contact Us</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <a href="#about"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Welcome to Prem Cyber Cafe</h3>
+                    <p><strong>Prem Cyber Cafe</strong> एक आधुनिक डिजिटल सेवा केंद्र है जहाँ सभी ऑनलाइन और कंप्यूटर संबंधित कार्य एक ही स्थान पर तेज़, सुरक्षित और भरोसेमंद तरीके से किए जाते हैं।</p>
+                    <br>
+                    <p>हमारा उद्देश्य हर व्यक्ति को आसान डिजिटल सहायता प्रदान करना है ताकि सरकारी और ऑनलाइन सेवाओं का लाभ सभी लोग आसानी से उठा सकें।</p>
+                    
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Fast Service</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Secure Work</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Trusted Support</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>All Digital Services</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&h=400&fit=crop" alt="Cyber Cafe">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <i class="fas fa-users"></i>
+                    <h3>5000+</h3>
+                    <p>Happy Customers</p>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-laptop"></i>
+                    <h3>10+</h3>
+                    <p>Computers</p>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-clock"></i>
+                    <h3>5+</h3>
+                    <p>Years Experience</p>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-star"></i>
+                    <h3>4.9</h3>
+                    <p>Rating</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>Online Form Filling</h3>
+                    <p>All Government & Private Online Form Apply Service</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-print"></i>
+                    </div>
+                    <h3>Printing & Scanning</h3>
+                    <p>Color & Black Printout, Document Scan & Xerox Facility</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-id-card"></i>
+                    </div>
+                    <h3>PAN Card Service</h3>
+                    <p>New PAN Apply, Correction & Update Service Available</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-address-card"></i>
+                    </div>
+                    <h3>Aadhaar Services</h3>
+                    <p>Aadhaar Update, Download & Related Assistance</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>CSC Digital Services</h3>
+                    <p>All CSC Portal Services & Digital Seva Solutions</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <h3>Internet Browsing</h3>
+                    <p>High Speed Internet Access for All Online Work</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-landmark"></i>
+                    </div>
+                    <h3>Government Services</h3>
+                    <p>Income Certificate, Caste, Residence & More Services</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Private Online Services</h3>
+                    <p>Job Apply, Exam Form, Ticket Booking & More</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="section pricing">
+        <div class="container">
+            <h2 class="section-title">Price List</h2>
+            <div class="pricing-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Service</th>
+                            <th>Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Black & White Print</td>
+                            <td>₹10 / Page</td>
+                        </tr>
+                        <tr>
+                            <td>Color Print</td>
+                            <td>₹20 / Page</td>
+                        </tr>
+                        <tr>
+                            <td>Document Scanning</td>
+                            <td>₹20</td>
+                        </tr>
+                        <tr>
+                            <td>Online Form Filling</td>
+                            <td>₹50+</td>
+                        </tr>
+                        <tr>
+                            <td>PAN Card Apply</td>
+                            <td>₹150</td>
+                        </tr>
+                        <tr>
+                            <td>Aadhaar Update Assistance</td>
+                            <td>₹50+</td>
+                        </tr>
+                        <tr>
+                            <td>Internet Browsing</td>
+                            <td>₹30 / Hour</td>
+                        </tr>
+                        <tr>
+                            <td>Resume / CV Making</td>
+                            <td>₹100</td>
+                        </tr>
+                        <tr>
+                            <td>Photo Print</td>
+                            <td>₹30</td>
+                        </tr>
+                        <tr>
+                            <td>Government Certificate Apply</td>
+                            <td>₹50+</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="pricing-note"><i class="fas fa-info-circle"></i> Prices may vary based on document complexity. Contact for exact pricing.</p>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section why-choose">
+        <div class="container">
+            <h2 class="section-title">Why Choose Us</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-bolt"></i>
+                    <h3>Fast Service</h3>
+                    <p>Quick turnaround time for all your digital needs</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Secure & Trusted</h3>
+                    <p>Your data is safe with us</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-headset"></i>
+                    <h3>Expert Support</h3>
+                    <p>Professional assistance for all services</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-rupee-sign"></i>
+                    <h3>Affordable Pricing</h3>
+                    <p>Transparent and competitive rates</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section gallery">
+        <div class="container">
+            <h2 class="section-title">Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&h=400&fit=crop" alt="Cyber Cafe">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&h=400&fit=crop" alt="Computer">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=600&h=400&fit=crop" alt="Office">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&h=400&fit=crop" alt="Internet">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=600&h=400&fit=crop" alt="Gaming">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1587620962725-abab7fe55159?w=600&h=400&fit=crop" alt="Work">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=600&h=400&fit=crop" alt="Technology">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=600&h=400&fit=crop" alt="Setup">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-user"></i>
+                        <div>
+                            <h4>Owner</h4>
+                            <p>R Ritik Kumar</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>7323078109</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <p>7323078109</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>nikeshkumar0147@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>Bhaluwahiya Chauk Main Road<br>Ramgarhwa to Raxaul</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Working Hours</h4>
+                            <p>Mon-Fri: 9 AM - 7 PM<br>Saturday: 9 AM - 5 PM<br>Sunday: Closed</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Send Message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="Mobile Number" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="map-container">
+                <iframe src="https://share.google/WNATxCA9lufqJKPyi" width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta section">
+        <div class="container">
+            <h2>Visit Our Cafe</h2>
+            <p>Experience the best digital services at affordable prices</p>
+            <a href="#contact" class="btn btn-primary">Contact Us Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Prem Cyber Cafe</h3>
+                    <p>Fast Service, Smart Solution</p>
+                    <p>Your one-stop destination for all digital services</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#services">Online Form Filling</a></li>
+                        <li><a href="#services">Printing & Scanning</a></li>
+                        <li><a href="#services">PAN Card</a></li>
+                        <li><a href="#services">Aadhar Services</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Prem Cyber Cafe. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <div class="floating-buttons">
+        <a href="https://wa.me/917323078109" class="float-btn whatsapp" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:7323078109" class="float-btn call">
+            <i class="fas fa-phone"></i>
+        </a>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
