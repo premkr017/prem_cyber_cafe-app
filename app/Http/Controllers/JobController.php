@@ -6,13 +6,25 @@ use Illuminate\Http\Request;
 
 class JobController extends Controller
 {
-    // Yeh index function missing tha, isko class ke andar add karein:
     public function index()
     {
-        // Agar aapke paas jobs ke liye koi blade file hai (jaise views/jobs.blade.php):
-        return view('jobs');
+        // Ek temporary dummy array banaya hai taaki page par jobs dikh sakein
+        $jobs = collect([
+            (object)[
+                'title' => 'Railway NTPC Recruitment 2026',
+                'department' => 'Indian Railways',
+                'last_date' => '31-08-2026',
+                'apply_link' => 'https://www.rrb.gov.in'
+            ],
+            (object)[
+                'title' => 'SSC CGL Online Form',
+                'department' => 'Staff Selection Commission',
+                'last_date' => '15-09-2026',
+                'apply_link' => 'https://ssc.gov.in'
+            ]
+        ]);
 
-        // Agar abhi file nahi banayi hai, toh test karne ke liye bas yeh likh dein:
-        // return "Jobs Page Coming Soon!";
+        // 'jobs' view ko load karte waqt humne compact('jobs') ke zariye variable ko bhej diya
+        return view('jobs', compact('jobs'));
     }
 }

@@ -10,6 +10,7 @@ use App\Http\Controllers\CareerController;
 use App\Http\Controllers\JobController;
 use App\Http\Controllers\ResultController;
 use App\Http\Controllers\ContactController;
+// use App\Http\Controllers\JobController;
 
 Route::get('/', [HomeController::class, 'index']); // Home
 Route::post('/form-submit', [HomeController::class, 'formSubmit']);
@@ -22,3 +23,4 @@ Route::get('/career', [CareerController::class, 'index']); // Career - sirf 1 ba
 Route::get('/jobs', [JobController::class, 'index']);
 Route::get('/result', [ResultController::class, 'index']);
 Route::get('/contact', [ContactController::class, 'index']);
+// Route::get('/jobs', [JobController::class, 'index']);
