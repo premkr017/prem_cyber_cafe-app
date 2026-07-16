@@ -13,7 +13,7 @@
         <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
 
             {{-- LOGO --}}
-            <a href="/" class="text-2xl font-bold">MIIT Cyber Cafe</a>
+            <a href="/" class="text-2xl font-bold">Prem Cyber Cafe & CSC Centre</a>
 
             {{-- MENU --}}
             <nav class="hidden md:flex space-x-6 font-medium">
@@ -38,7 +38,7 @@
     {{-- FOOTER --}}
     <footer class="bg-gray-800 text-white py-8 mt-16">
         <div class="max-w-7xl mx-auto px-6 text-center">
-            <p>© 2026 MIIT Cyber Cafe. All Rights Reserved.</p>
+            <p>© 2026 Prem Enterprises. All Rights Reserved.</p>
         </div>
     </footer>
 

@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Contact Us - MIIT Cyber Cafe')
+@section('title', 'Contact Us - Prem Cyber Cafe & CSC Centre')
 
 @section('content')
 <section class="py-20 bg-gray-50">
@@ -8,10 +8,10 @@
         <h1 class="text-4xl font-bold text-center mb-10">Contact Us</h1>
 
         <div class="bg-white p-8 rounded-lg shadow-lg">
-            <h2 class="text-2xl font-bold mb-4">MIIT Cyber Cafe</h2>
-            <p class="mb-2"><b>Address:</b> Patna, Bihar, India</p>
-            <p class="mb-2"><b>Phone:</b> +91 98765 43210</p>
-            <p class="mb-4"><b>Email:</b> info@miitcyber.com</p>
+            <h2 class="text-2xl font-bold mb-4">Prem Cyber Cafe & CSC Centre</h2>
+            <p class="mb-2"><b>Address:</b> East Champaran, Bihar, India</p>
+            <p class="mb-2"><b>Phone:</b> +91 7323078109</p>
+            <p class="mb-4"><b>Email:</b> nikeshkumar0147@gmail.com.com</p>
 
             <h3 class="text-xl font-bold mt-6 mb-3">Message Bheje</h3>
             <form>

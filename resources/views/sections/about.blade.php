@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'About Us - MIIT Cyber Cafe')
+@section('title', 'About Us - MIIT Cyber Cafe & CSC Centre')
 
 @section('content')
 
@@ -19,10 +19,10 @@
             {{-- Left Side: Text Content --}}
             <div>
                 <h3 class="text-2xl md:text-3xl font-bold text-blue-700 mb-4">
-                    MIIT Cyber Cafe & CSC Centre का परिचय
+                    Prem Cyber Cafe & CSC Centre का परिचय
                 </h3>
                 <p class="text-gray-600 mb-4 leading-relaxed">
-                    हमारा Cyber Cafe Patna में <span class="font-semibold text-blue-600">2019</span> से कार्यरत है।
+                    हमारा Cyber Cafe East Champaran में <span class="font-semibold text-blue-600">2019</span> से कार्यरत है।
                     हम CSC के अधिकृत सेवा केंद्र हैं और यहाँ सभी सरकारी व डिजिटल सेवाएं एक ही छत के नीचे उपलब्ध कराई जाती हैं।
                 </p>
                 <p class="text-gray-600 mb-6 leading-relaxed">
@@ -54,7 +54,7 @@
             {{-- Right Side: Image --}}
             <div>
                 <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800&auto=format&fit=crop"
-                     alt="MIIT Cyber Cafe CSC Centre"
+                     alt="Prem Cyber Cafe & CSC Centre"
                      class="rounded-xl shadow-2xl w-full object-cover">
                 <p class="text-center text-sm text-gray-500 mt-3 font-medium">CSC Authorized Centre</p>
             </div>

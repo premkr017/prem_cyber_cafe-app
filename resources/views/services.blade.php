@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'All Services - MIIT Cyber Cafe')
+@section('title', 'All Services - Prem Cyber Cafe & CSC Centre')
 
 @section('content')
 <section class="py-20 bg-gray-50">
